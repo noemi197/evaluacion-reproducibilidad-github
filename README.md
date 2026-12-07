@@ -50,7 +50,7 @@ El análisis genera los siguientes archivos:
 - `resultados/correlacion.txt`
 - `resultados/sesion.txt`
 
-Estos archivos contienen el resumen estadístico, el gráfico de dispersión, los resultados de correlación y la información de la sesión de R.sss
+Estos archivos contienen el resumen estadístico, el gráfico de dispersión, los resultados de correlación y la información de la sesión de R.
 
 
 
