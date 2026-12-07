@@ -1,4 +1,13 @@
 
+# PASO 1: IMPORTAR LOS DATOS
+
+datos <- read.csv("datos/practica 15 noemi -practica.csv")
+
+
+
+
+
+
 # PASO 7: ANALISIS ESTADISTICO
 
 # Seleccionar los datos completos
