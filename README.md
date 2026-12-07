@@ -106,7 +106,7 @@ https://github.com/noemi197/evaluacion-reproducibilidad-github
 
 - Número de observaciones completas (N): 10.
 - Correlación de Pearson (r): 0.9405645.
-- Hash exacto del commit ejecutado durante la prueba de reproducibilidad: pendiente de verificar.
-- Hash exacto del commit final integrado en la rama `main`: pendiente de verificar.
+- Hash del commit que contiene la corrección del script: `6b13eaa1f21418707814abd47752bebe04530b9b`.
+- Hash del commit final integrado en la rama `main`: `481a28611d0352c8ae3d75fbc6b86602e2749a0c`.
 
 
