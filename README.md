@@ -51,3 +51,62 @@ El análisis genera los siguientes archivos:
 - `resultados/sesion.txt`
 
 Estos archivos contienen el resumen estadístico, el gráfico de dispersión, los resultados de correlación y la información de la sesión de R.sss
+
+
+
+
+
+## 12. Interpretación estadística de los resultados
+
+El análisis se realizó con 10 observaciones completas (N = 10). Se obtuvo un coeficiente de correlación de Pearson de r = 0.9405645, lo que indica una relación lineal positiva muy fuerte entre las horas de estudio y el puntaje obtenido.
+
+Esto significa que, en los datos analizados, a mayor cantidad de horas de estudio se observa una tendencia a obtener puntajes más altos. Sin embargo, esta correlación no demuestra que las horas de estudio sean la única causa de un mejor puntaje.
+
+## 13. Respuestas individuales
+
+**Autora: Noemi Antay**
+
+### 1. ¿Qué información permite repetir el análisis con los mismos datos? ¿Y qué habría que hacer para estudiar la misma pregunta con datos nuevos?
+
+Para repetir el análisis con los mismos datos se necesita el archivo CSV original, el código de R utilizado, las variables analizadas y las instrucciones para ejecutar el proyecto. También se debe conservar la estructura de carpetas y contar con las librerías necesarias.
+
+Para estudiar la misma pregunta con datos nuevos, se tendría que recopilar información de nuevos participantes utilizando las mismas variables y criterios. Después, se actualizaría el archivo CSV, se verificaría la calidad de los datos y se ejecutaría nuevamente el script de análisis.
+
+### 2. ¿Qué diferencia hay entre un commit y un Pull Request? ¿Y cómo ayuda la revisión a detectar un problema concreto de reproducibilidad?
+
+Un commit es un registro de los cambios realizados en los archivos del proyecto, acompañado de un mensaje que describe la modificación. Un Pull Request es una solicitud para integrar los cambios de una rama a otra, permitiendo revisar las modificaciones antes de incorporarlas.
+
+La revisión ayuda a detectar problemas de reproducibilidad porque permite comprobar si el código funciona, si las rutas de los archivos son correctas y si las instrucciones permiten ejecutar nuevamente el análisis. En este proyecto, se incorporó la importación automática del archivo CSV para evitar que el objeto `datos` no estuviera disponible al ejecutar el script.
+
+## 14. Entrega del proyecto
+
+**Repositorio de GitHub:**  
+https://github.com/noemi197/evaluacion-reproducibilidad-github
+
+**Pull Requests integrados:**
+
+- PR 1 – Mejora de la validación y control de calidad de los datos: https://github.com/noemi197/evaluacion-reproducibilidad-github/pull/1
+- PR 2 – Actualización de la documentación del proyecto: https://github.com/noemi197/evaluacion-reproducibilidad-github/pull/2
+
+**Archivos y estructura del proyecto:**
+
+- Archivo del proyecto de RStudio (`.Rproj`).
+- Script de análisis: `scripts/analisis R.R`.
+- Datos originales: `datos/practica 15 noemi -practica.csv`.
+- Archivo de documentación: `README.md`.
+- Archivo de exclusiones de Git: `.gitignore`.
+
+**Datos de verificación de los integrantes:**
+
+- Autora: Noemi Antay.
+- Trabajo realizado: individual.
+- Observación: no se contó con un segundo integrante para realizar una revisión externa. Se efectuó una autorrevisión técnica y se dejó constancia de ello en GitHub.
+
+**Verificación de reproducibilidad:**
+
+- Número de observaciones completas (N): 10.
+- Correlación de Pearson (r): 0.9405645.
+- Hash exacto del commit ejecutado durante la prueba de reproducibilidad: pendiente de verificar.
+- Hash exacto del commit final integrado en la rama `main`: pendiente de verificar.
+
+
