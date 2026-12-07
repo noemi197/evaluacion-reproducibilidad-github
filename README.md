@@ -35,7 +35,7 @@ Se identificó un valor faltante en la variable puntaje, correspondiente al estu
 3. Verificar que el archivo CSV se encuentre dentro de la carpeta `datos/`.
 4. Ejecutar el script de análisis mediante la instrucción:
 
-   `source("scripts/analisis R.R")`
+  source("scripts/analisis.R")
 
 5. El script importará automáticamente los datos, realizará el análisis estadístico y creará la carpeta `resultados/` si no existe.
 6. Comprobar que se hayan generado los cuatro archivos de salida correspondientes.
@@ -91,7 +91,7 @@ https://github.com/noemi197/evaluacion-reproducibilidad-github
 **Archivos y estructura del proyecto:**
 
 - Archivo del proyecto de RStudio (`.Rproj`).
-- Script de análisis: `scripts/analisis R.R`.
+- scripts/analisis.R.
 - Datos originales: `datos/practica 15 noemi -practica.csv`.
 - Archivo de documentación: `README.md`.
 - Archivo de exclusiones de Git: `.gitignore`.
