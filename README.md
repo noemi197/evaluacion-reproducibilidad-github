@@ -103,10 +103,10 @@ https://github.com/noemi197/evaluacion-reproducibilidad-github
 - Observación: no se contó con un segundo integrante para realizar una revisión externa. Se efectuó una autorrevisión técnica y se dejó constancia de ello en GitHub.
 
 **Verificación de reproducibilidad:**
-
 - Número de observaciones completas (N): 10.
 - Correlación de Pearson (r): 0.9405645.
-- Hash del commit que contiene la corrección del script: `6b13eaa1f21418707814abd47752bebe04530b9b`.
-- Hash del commit final integrado en la rama `main`: `481a28611d0352c8ae3d75fbc6b86602e2749a0c`.
+- Commit ejecutado durante la prueba de reproducibilidad: `6b13eaa1f21418707814abd47752bebe04530b9b`.
+- Commit final integrado en la rama `main`: `952ff3b65360844ca3464d390277ede186071ef2`.
+- Resultado: el script se ejecutó correctamente y generó los cuatro archivos de resultados.
 
 
